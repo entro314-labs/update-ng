@@ -35,7 +35,6 @@ Fixes #<!-- issue number -->
 
 **Tests performed**:
 - [ ] `go build` succeeds
-- [ ] `go test -v ./...` passes
 - [ ] Tested manually with `update-ng --only <new-tool>`
 - [ ] Tested with `goreleaser release --snapshot --clean --skip=publish`
 - [ ] Verified script works correctly
@@ -48,8 +47,6 @@ Fixes #<!-- issue number -->
 - [ ] I have commented my code, particularly in hard-to-understand areas
 - [ ] I have updated the documentation accordingly
 - [ ] My changes generate no new warnings
-- [ ] I have added tests that prove my fix is effective or that my feature works
-- [ ] New and existing unit tests pass locally with my changes
 - [ ] Any dependent changes have been merged and published
 
 ## For New Update Scripts

@@ -5,13 +5,6 @@ update-ng
 dist/
 *.snap
 
-# Test binaries
-*.test
-
-# Coverage
-*.out
-coverage.txt
-
 # IDEs
 .vscode/
 .idea/

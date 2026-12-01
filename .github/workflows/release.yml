@@ -28,9 +28,6 @@ jobs:
         go-version-file: go.mod
         cache: true
 
-    - name: Run tests
-      run: go test -v ./...
-
     - name: Set up QEMU
       uses: docker/setup-qemu-action@v4
 

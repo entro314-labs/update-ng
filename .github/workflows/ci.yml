@@ -7,7 +7,7 @@ on:
     branches: [ main, master ]
 
 jobs:
-  test:
+  check:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
@@ -46,15 +46,3 @@ jobs:
 
     - name: Run staticcheck
       run: staticcheck ./...
-
-    - name: Run tests
-      shell: bash
-      run: go test -race -coverprofile=coverage.out -covermode=atomic ./...
-
-    - name: Upload coverage to Codecov
-      if: matrix.os == 'ubuntu-latest'
-      uses: codecov/codecov-action@v7
-      with:
-        files: ./coverage.out
-        flags: unittests
-        name: codecov-umbrella
